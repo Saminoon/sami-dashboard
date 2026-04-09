@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sami-dashboard/static/css/main.c4aab3d7.css",
+    "main.js": "/sami-dashboard/static/js/main.95206c2d.js",
+    "index.html": "/sami-dashboard/index.html",
+    "main.c4aab3d7.css.map": "/sami-dashboard/static/css/main.c4aab3d7.css.map",
+    "main.95206c2d.js.map": "/sami-dashboard/static/js/main.95206c2d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4aab3d7.css",
+    "static/js/main.95206c2d.js"
+  ]
+}
